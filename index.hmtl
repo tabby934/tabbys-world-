@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tabby's World 💜</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #21102f, #54266f, #b99ad9);
+    color: #fff8ff;
+    text-align: center;
+}
+
+header {
+    padding: 35px 15px 20px;
+}
+
+.brand {
+    color: #f8d98a;
+    font-size: 15px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: 38px;
+    color: #ffe4a3;
+    margin: 18px 0 10px;
+}
+
+.tagline {
+    font-size: 17px;
+    color: #f5e5ff;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 25px;
+}
+
+.card {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,225,170,0.5);
+    border-radius: 25px;
+    padding: 25px;
+    margin: 22px 0;
+    box-shadow: 0 10px 30px rgba(20,0,30,0.2);
+}
+
+h2 {
+    color: #ffe2a0;
+    font-size: 25px;
+}
+
+p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.hero-img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #f5d68e;
+    margin-top: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 9px 0;
+    border-radius: 12px;
+    border: 1px solid #e5c8f0;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    background: #fffaff;
+    color: #381746;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+button {
+    background: linear-gradient(135deg, #f8d98a, #d6a94f);
+    color: #381746;
+    border: none;
+    padding: 14px 23px;
+    border-radius: 30px;
+    margin: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+footer {
+    padding: 25px 15px 35px;
+    color: #ffe4a3;
+    font-size: 14px;
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    .container {
+        padding: 14px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">Welcome to</div>
+    <h1>Tabby's World 💜</h1>
+    <p class="tagline">
+        Dream big. Live beautifully.<br>
+        Be yourself. ✨
+    </p>
+</header>
+
+<main class="container">
+
+    <section class="card">
+        <h2>🌸 My Beautiful World 🌸</h2>
+        <p>
+            A little world filled with dreams,
+            love, inspiration and happiness.
+        </p>
+
+        <img
+        class="hero-img"
+        src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=900"
+        alt="Beautiful pink flowers">
+    </section>
+
+    <section class="card">
+        <h2>About My World 💕</h2>
+        <p>
+            This is my little corner of the internet.
+            A place for happiness, creativity,
+            inspiration and beautiful dreams.
+        </p>
+        <p>
+            Come as you are and enjoy the beauty
+            of being yourself. 💜
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>✨ A Little Inspiration ✨</h2>
+        <p>
+            Believe in yourself.
+            Your dreams deserve a chance to grow. 🌷
+        </p>
+
+        <button onclick="alert('You are amazing! Never forget that 💜')">
+            Send Love ❤️
+        </button>
+
+        <button onclick="alert('Keep dreaming big! Your time will come ✨')">
+            My Dreams 🌸
+        </button>
+    </section>
+
+    <section class="card">
+        <h2>💌 Leave Me a Message</h2>
+        <p>
+            I'd love to hear from you!
+            Send me a little hello. 💜
+        </p>
+
+        <form action="mailto:tm9703603@gmail.com"
+              method="post"
+              enctype="text/plain">
+
+            <input type="text"
+                   name="Name"
+                   placeholder="Your name"
+                   required>
+
+            <input type="email"
+                   name="Email"
+                   placeholder="Your email"
+                   required>
+
+            <textarea name="Message"
+                      placeholder="Write your message here..."
+                      required></textarea>
+
+            <button type="submit">
+                Send Message 💜
+            </button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    Made with love by Tabby 💜
+    <p>Thank you for visiting my little world. ✨</p>
+</footer>
+
+</body>
+</html>
